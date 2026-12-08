@@ -8,9 +8,9 @@ Entry for the [Funniest CAPTCHA One-Liner](https://make.fun/bounty/u-crisp-walru
 
 ## The line
 
-> Please click 'I'm not a robot' again, but slower. You did it in 0.4 seconds, and only a robot is ever that sure.
+> Thank you for labelling another crosswalk for our self-driving cars. One more and we'll believe you're human; two more and they might even stop for you.
 
-112 characters, one line.
+152 characters, one line.
 
 ## How it works
 

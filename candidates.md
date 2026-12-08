@@ -12,7 +12,12 @@ Every count below was verified with Python len() on the exact string.
 
 ## Chosen
 
-### F1 — too fast, too sure (112 characters)
+### R1 — Quick revision, pasted verbatim (152 characters)
+"Thank you for labelling another crosswalk for our self-driving cars. One more and we'll believe you're human; two more and they might even stop for you."
+
+This is the Quick (Smart) revision, pasted verbatim — not paraphrased, not edited. First review scored the F1 line below 21/25: the angle was too common ("too fast, too perfect, so not human" is a worn-out CAPTCHA joke) and the setup was slow (the first sentence was a setup the joke did not need). This revision replaces F1 as the winner in main.py and in the README. Character count verified with Python len() on the exact string: 152, within the 200-character gate.
+
+### F1 — too fast, too sure (112 characters) — superseded by R1 above
 "Please click 'I'm not a robot' again, but slower. You did it in 0.4 seconds, and only a robot is ever that sure."
 
 Why it wins: the twist inverts the test itself. Clicking fast and confidently is exactly what gives you away as a robot, so passing quickly becomes failing. That lands on the first read (criterion 2), it is a concrete CAPTCHA action with a measured number, 0.4 seconds (criteria 1 and 4), the voice is a polite instruction curdling into suspicion and smugness (criterion 3), and the angle is timing and hesitation, not the saturated traffic-light or grid jokes (criterion 5). The sting lands on the human: your certainty is the evidence against you. This line is written to beat a first-place entry head-to-head, not just to clear a bar.
