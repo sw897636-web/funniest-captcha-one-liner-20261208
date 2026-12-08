@@ -12,7 +12,12 @@ Every count below was verified with Python len() on the exact string.
 
 ## Chosen
 
-### R1 — Quick revision, pasted verbatim (152 characters)
+### R2 — Quick re-review revision, pasted verbatim (123 characters)
+"Please select every crosswalk carefully. Our self-driving cars only brake for verified humans, and you're still unverified."
+
+This is the Quick (Smart) re-review revision, pasted verbatim — not paraphrased, not edited. The re-review scored R1 below 23/25, below the 24/25 floor. This revision replaces R1 as the winner in main.py, in the static entry.txt, and in the README. Character count verified with Python len() on the exact string: 123, within the 200-character gate.
+
+### R1 — Quick revision, pasted verbatim (152 characters) — superseded by R2 above
 "Thank you for labelling another crosswalk for our self-driving cars. One more and we'll believe you're human; two more and they might even stop for you."
 
 This is the Quick (Smart) revision, pasted verbatim — not paraphrased, not edited. First review scored the F1 line below 21/25: the angle was too common ("too fast, too perfect, so not human" is a worn-out CAPTCHA joke) and the setup was slow (the first sentence was a setup the joke did not need). This revision replaces F1 as the winner in main.py and in the README. Character count verified with Python len() on the exact string: 152, within the 200-character gate.

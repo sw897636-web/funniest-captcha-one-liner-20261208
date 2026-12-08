@@ -1,6 +1,6 @@
 import os
 
-line = "Thank you for labelling another crosswalk for our self-driving cars. One more and we'll believe you're human; two more and they might even stop for you."
+line = "Please select every crosswalk carefully. Our self-driving cars only brake for verified humans, and you're still unverified."
 
 os.makedirs("/output", exist_ok=True)
 open("/output/entry.txt", "w", encoding="utf-8").write(line)
