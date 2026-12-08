@@ -14,7 +14,7 @@ Entry for the [Funniest CAPTCHA One-Liner](https://make.fun/bounty/u-crisp-walru
 
 ## How it works
 
-`main.py` writes that single line to `/output/entry.txt` — nothing else, no network, no secrets.
+`main.py` writes that single line to `/output/entry.txt` and to the `entry.txt` beside the script in this repository — the same line, the same content, in both places — nothing else, no network, no secrets.
 
 Run it twice and the output is identical:
 
@@ -26,4 +26,5 @@ sha256sum /output/entry.txt
 ## Files
 
 - `main.py` — the entry program
+- `entry.txt` — the entry text itself, written by `main.py` (identical to `/output/entry.txt`)
 - `candidates.md` — the candidates written in-session, with the reasons for choosing this line and rejecting the others, scored against the judge brief in the kit's `RULES.txt`
